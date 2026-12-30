@@ -4,5 +4,7 @@
   <a href="https://github.com/Moriasta/Subshift">Subshift</a>　·　
   <a href="https://github.com/Moriasta/gluelog">gluelog</a>　·　
   <a href="https://github.com/Moriasta/LocalLint">LocalLint</a>　·　
+  <a href="https://github.com/Moriasta/LogScrub">LogScrub</a>　·　
+  <a href="https://github.com/Moriasta/FlatDiff">FlatDiff</a>　·　
   <a href="https://github.com/Moriasta/ai-vtuber-live2d-memory-spec">AI VTuber</a>
 </p>
