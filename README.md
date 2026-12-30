@@ -1,1 +1,1 @@
-<img src="./train.svg" width="100%" alt="電車窗外的藍天，下方跑馬燈不斷拼出無釐頭短句">
+<a href="https://raw.githubusercontent.com/Moriasta/Moriasta/main/train.svg" title="開啟電車插圖原圖"><img src="./train.svg" width="100%" alt="電車窗外的藍天，下方跑馬燈不斷拼出無釐頭短句"></a>
